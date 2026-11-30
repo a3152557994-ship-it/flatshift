@@ -23,3 +23,7 @@
 - MileDeck (2026 IRS Split-Rate Offline Auto Mileage Log): https://a3152557994-ship-it.github.io/miledeck/
 - FlatShift (Nurse & Shift Worker Overtime Paycheck Calendar): https://a3152557994-ship-it.github.io/flatshift/
 - OPC Micro-Tools Hub (16 Browser-Local AI & Productivity Utilities): https://a3152557994-ship-it.github.io/opc-tools/
+
+## Competitor Comparisons (No-Subscription Alternatives)
+- FlatShift vs NurseGrid (NurseGrid Alternative (Offline, Ad-Free, Paycheck Math): FlatShift vs NurseGrid (2026)): https://a3152557994-ship-it.github.io/flatshift/vs-nursegrid.html
+- FlatShift vs Supershift (Supershift Alternative (One-Time Purchase, No Ads): FlatShift vs Supershift (2026)): https://a3152557994-ship-it.github.io/flatshift/vs-supershift.html
