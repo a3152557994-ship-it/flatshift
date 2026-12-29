@@ -1,7 +1,7 @@
 {
-  "name": "FlatShift — Shift Work Calendar, Clock-In & Overtime Pay Calculator",
+  "name": "FlatShift · Shift pay calculator | Free web preview",
   "short_name": "FlatShift",
-  "description": "Ad-free offline shift calendar and overtime paycheck calculator for nurses, healthcare staff, and hourly workers. 1-tap Nurse 3x12 & DuPont rotation painter, night differential math, dark mode, PDF timesheets, and $9.99 lifetime buyout.",
+  "description": "See how an unpaid break, overtime and the night differential affect the total. Print the breakdown to check against your pay stub. Free web preview · The iOS app was awaiting App Store review on December 29, 2026.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F4F6FA",
